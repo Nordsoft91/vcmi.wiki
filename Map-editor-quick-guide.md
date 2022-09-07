@@ -51,11 +51,13 @@ There are 3 buttons switching views <img width="131" alt="Снимок экра�
 ### Grid view
 
 **Grid** show/hide grid
+
 <img width="153" alt="Снимок экрана 2022-09-07 в 06 49 39" src="https://user-images.githubusercontent.com/9308612/188777723-934d693b-247d-42a6-815c-aecd0d34f653.png">
 
 ### Passability view
 
 **Pass** show/hide passability map
+
 <img width="190" alt="Снимок экрана 2022-09-07 в 06 51 46" src="https://user-images.githubusercontent.com/9308612/188778010-a1d45d59-7333-4432-b83f-57190fbe09f4.png">
 
 # Setup terrain
