@@ -35,3 +35,19 @@ There are 3 buttons switching views <img width="131" alt="Снимок экра�
 * Button "[]" - non-additive rectangle selection
 * Button "O" - lasso brush (not implemented yet)
 * Button "E" - object erase, not a brush
+
+
+## Fill obstacles
+
+Map editor supports automatic obstacle placement.
+
+To do that, select area (see Setup terrains) and press **Fill** button from the toolbar
+<img width="222" alt="Снимок экрана 2022-09-07 в 06 56 05" src="https://user-images.githubusercontent.com/9308612/188778572-f80b3706-1713-40c7-a5aa-e4c3b9fc6649.png">
+
+<img width="335" alt="Снимок экрана 2022-09-07 в 06 57 23" src="https://user-images.githubusercontent.com/9308612/188778694-507009a1-4bb0-4f37-afc7-4aa26a6f3eeb.png">
+
+<img width="350" alt="Снимок экрана 2022-09-07 в 06 57 41" src="https://user-images.githubusercontent.com/9308612/188778728-f66adcbe-9cf2-41f2-8947-f60b38901317.png">
+
+`Note: obstacle placer may occupy few neighbour tiles outside of selected area`
+
+
