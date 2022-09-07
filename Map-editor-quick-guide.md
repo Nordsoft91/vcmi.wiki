@@ -96,7 +96,7 @@ To do that, select area (see Setup terrains) and press **Fill** button from the 
 
 `Note: obstacle placer may occupy few neighbour tiles outside of selected area`
 
-# Manipulating with objects
+# Manipulating objects
 
 ## Adding new objects
 
