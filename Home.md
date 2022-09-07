@@ -1,6 +1,6 @@
-## [Introduction](https://github.com/Nordsoft91/vcmi/wiki/Introduction)
+### [Introduction](https://github.com/Nordsoft91/vcmi/wiki/Introduction)
 
-## [Quick guide](https://github.com/Nordsoft91/vcmi/wiki/Map-editor-quick-guide)
+### [Quick guide](https://github.com/Nordsoft91/vcmi/wiki/Map-editor-quick-guide)
 
 * [Interface](https://github.com/Nordsoft91/vcmi/wiki/Map-editor-quick-guide#interface)
 
