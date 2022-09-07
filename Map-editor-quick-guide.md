@@ -32,8 +32,13 @@ Templates are dynamically filtered depending on parameters you choose.
 
 <img width="412" alt="Снимок экрана 2022-09-07 в 07 37 35" src="https://user-images.githubusercontent.com/9308612/188783360-1c042782-328d-4692-952f-58fa5110d0d0.png">
 
-** Map load & save
-To load the map, press 
+## Map load & save
+
+To load the map, press open and select map file from the browser.
+
+**It's very important** that you can open maps from the **<VCMI data>/Maps** folder only.
+
+You can load both *.h3m and *.vmap formats but for saving *.vmap is allowed only.
 
 # Views
 
