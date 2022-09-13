@@ -12,6 +12,12 @@ All those points I'm going to address with new C++ implementation. It uses QT wh
 
 # Compatibility questions
 
+## Platform compatibility
+
+vcmieditor is a cross-platform application, so in general can support all platforms, supported by VCMI.
+
+However, currently it supports 64 bit systems only.
+
 ## Engine compatibility
 
 vcmieditor is independent application so potentially it can be installed just in the folder with existing stable vcmi. However, on the initial stages of development compatibility was not preserved because major changes were needed to introduce into vcmi library. So it's recommended to download full package to use editor.
